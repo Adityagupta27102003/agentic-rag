@@ -1,0 +1,12 @@
+{"question": "How many PTO days do full-time employees get per year?", "sources": ["employee-handbook.md"], "must_include": ["21"]}
+{"question": "How much unused PTO can I carry over to next year?", "sources": ["employee-handbook.md"], "must_include": ["5"]}
+{"question": "Which days are anchor days for in-office work?", "sources": ["employee-handbook.md"], "must_include": ["Tuesday", "Thursday"]}
+{"question": "What is the payload capacity of the Atlas robot?", "sources": ["product-specs.md"], "must_include": ["1,200"]}
+{"question": "How long does it take to charge the NW-200 to 80 percent?", "sources": ["product-specs.md"], "must_include": ["45"]}
+{"question": "How long is the battery warranty?", "sources": ["product-specs.md"], "must_include": ["3 years"]}
+{"question": "How often must the incident commander post updates during a SEV1?", "sources": ["incident-runbook.md"], "must_include": ["30 minutes"]}
+{"question": "What should I do if task assignment latency is high?", "sources": ["incident-runbook.md"], "must_include": ["route-planner"]}
+{"question": "What is the API rate limit per token?", "sources": ["fleet-api.md"], "must_include": ["600"]}
+{"question": "How are webhook payloads signed?", "sources": ["fleet-api.md"], "must_include": ["HMAC-SHA256"]}
+{"question": "When is the robot.battery_low webhook sent?", "sources": ["fleet-api.md"], "must_include": ["15%"]}
+{"question": "What is the company's stock price?", "sources": [], "must_include": []}

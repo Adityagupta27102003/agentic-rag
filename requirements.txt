@@ -1,0 +1,8 @@
+langgraph>=1.2
+langchain-core>=1.8
+langchain-anthropic>=1.7
+python-dotenv>=1.0
+rich>=13.0
+pytest>=8.0
+rank-bm25>=0.2.2
+pypdf>=5.0
