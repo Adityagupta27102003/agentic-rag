@@ -6,6 +6,8 @@ A question-answering agent over your own documents that **decides** how to answe
 
 Ships with a small fictional company knowledge base (HR handbook, product specs, incident runbook, API docs). Point `--docs` at your own folder of `.md`, `.txt` or `.pdf` files.
 
+Example output:
+
 ```text
 $ python -m agentic_rag ask "How long does it take to charge the Atlas to 80%?" -v
   > route: retrieve
